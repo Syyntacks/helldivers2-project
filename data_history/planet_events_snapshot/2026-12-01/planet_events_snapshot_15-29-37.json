@@ -1,0 +1,82 @@
+[
+    {
+        "index": 156,
+        "name": "CHARBAL-VII",
+        "sector": "Andromeda",
+        "biome": {
+            "name": "Acidic Badlands",
+            "description": "Dense, toxic fumes from deep within the planet's crust seep out of cracks in the earth and coat the ground in a sickly haze."
+        },
+        "hazards": [
+            {
+                "name": "Acid Storms",
+                "description": "Corrosive acid storms temporarily reduce armor effectiveness for both enemy and friendly units."
+            }
+        ],
+        "hash": 3531149629,
+        "position": {
+            "x": -0.6009798,
+            "y": 0.2024094
+        },
+        "waypoints": [
+            72,
+            154,
+            158
+        ],
+        "maxHealth": 2000000,
+        "health": 2000000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5763,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1649885,
+            "maxHealth": 1750000,
+            "startTime": "2026-11-30T09:20:40Z",
+            "endTime": "2026-12-02T09:20:40Z",
+            "campaignId": 51794,
+            "jointOperationIds": [
+                5763
+            ]
+        },
+        "statistics": {
+            "missionsWon": 7771745,
+            "missionsLost": 886485,
+            "missionTime": 27498119861,
+            "terminidKills": 12838,
+            "automatonKills": 2109379468,
+            "illuminateKills": 659,
+            "bulletsFired": 10971378830,
+            "bulletsHit": 12156655610,
+            "timePlayed": 27498119861,
+            "deaths": 69090717,
+            "revives": 0,
+            "friendlies": 5735750,
+            "missionSuccessRate": 89,
+            "accuracy": 100,
+            "playerCount": 1723
+        },
+        "attacking": [
+            157,
+            158
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 1230494439,
+                "name": "UTOPIA VAREN",
+                "description": "null",
+                "health": 1000000,
+                "maxHealth": 1000000,
+                "size": "Settlement",
+                "regenPerSecond": 2.7777777,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 602
+            }
+        ]
+    }
+]
