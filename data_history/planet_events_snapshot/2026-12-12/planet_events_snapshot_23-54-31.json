@@ -1,0 +1,173 @@
+[
+    {
+        "index": 246,
+        "name": "VEGA BAY",
+        "sector": "Ymir",
+        "biome": {
+            "name": "Icy Glaciers",
+            "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+        },
+        "hazards": [
+            {
+                "name": "Blizzards",
+                "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+            }
+        ],
+        "hash": 229350423,
+        "position": {
+            "x": -0.7952854,
+            "y": 0.4969178
+        },
+        "waypoints": [
+            245,
+            247,
+            249
+        ],
+        "maxHealth": 1500000,
+        "health": 1500000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5780,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1640308,
+            "maxHealth": 1650000,
+            "startTime": "2026-12-12T09:04:33Z",
+            "endTime": "2026-12-14T09:04:33Z",
+            "campaignId": 51815,
+            "jointOperationIds": [
+                5780
+            ]
+        },
+        "statistics": {
+            "missionsWon": 3314537,
+            "missionsLost": 247575,
+            "missionTime": 11989516006,
+            "terminidKills": 9297,
+            "automatonKills": 953364102,
+            "illuminateKills": 3536,
+            "bulletsFired": 4809194889,
+            "bulletsHit": 5282667636,
+            "timePlayed": 11989516006,
+            "deaths": 24792773,
+            "revives": 0,
+            "friendlies": 2708265,
+            "missionSuccessRate": 93,
+            "accuracy": 100,
+            "playerCount": 775
+        },
+        "attacking": [
+            249
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 4253491601,
+                "name": "ONSEN",
+                "description": "null",
+                "health": 100000,
+                "maxHealth": 100000,
+                "size": "Settlement",
+                "regenPerSecond": 0.2777778,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 195
+            },
+            {
+                "id": 1,
+                "hash": 1061744043,
+                "name": "GIRI",
+                "description": "null",
+                "health": 200000,
+                "maxHealth": 200000,
+                "size": "Town",
+                "regenPerSecond": 0.5555556,
+                "availabilityFactor": 0.36926165,
+                "isAvailable": false,
+                "players": 0
+            },
+            {
+                "id": 2,
+                "hash": 3878380748,
+                "name": "SAPPORO",
+                "description": "null",
+                "health": 200000,
+                "maxHealth": 200000,
+                "size": "Town",
+                "regenPerSecond": 0.5555556,
+                "availabilityFactor": 0.8334069,
+                "isAvailable": true,
+                "players": 183
+            }
+        ]
+    },
+    {
+        "index": 261,
+        "name": "FURY",
+        "sector": "Xzar",
+        "biome": {
+            "name": "Magma",
+            "description": "Constant eruptions keep this planet covered in lava flows and utterly inhospitable to Democratic life. It also makes it a treasure trove of rare minerals."
+        },
+        "hazards": [
+            {
+                "name": "None",
+                "description": "This planet's environment is not yet known, or has no environmental modifiers."
+            }
+        ],
+        "hash": 3487417548,
+        "position": {
+            "x": -0.729,
+            "y": 0.172
+        },
+        "waypoints": [
+            154,
+            158,
+            242
+        ],
+        "maxHealth": 2000000,
+        "health": 2000000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5777,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1588299,
+            "maxHealth": 1600000,
+            "startTime": "2026-12-11T13:54:43Z",
+            "endTime": "2026-12-13T13:54:43Z",
+            "campaignId": 51811,
+            "jointOperationIds": [
+                5777
+            ]
+        },
+        "statistics": {
+            "missionsWon": 4055383,
+            "missionsLost": 810459,
+            "missionTime": 16274657226,
+            "terminidKills": 30137,
+            "automatonKills": 1233087072,
+            "illuminateKills": 26696,
+            "bulletsFired": 8145326684,
+            "bulletsHit": 8555545908,
+            "timePlayed": 16274657226,
+            "deaths": 40446744,
+            "revives": 0,
+            "friendlies": 3659311,
+            "missionSuccessRate": 83,
+            "accuracy": 100,
+            "playerCount": 564
+        },
+        "attacking": [
+            158,
+            242
+        ],
+        "regions": []
+    }
+]
