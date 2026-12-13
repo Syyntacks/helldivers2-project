@@ -37,6 +37,9 @@ urls = {
     "news_feed": base_url + os.environ["NEWS_FEED"],
     "planets": base_url + os.environ["PLANETS"],
     "planet_events": base_url + os.environ["PLANET_EVENTS"],
+    # Raw war status: holds planetActiveEffects (subfactions etc.) and jointOperations.
+    # Falls back to the default path so CI works without a new WAR_STATUS secret.
+    "war_status": base_url + (os.environ.get("WAR_STATUS") or "raw/api/WarSeason/801/Status"),
     "updates": os.environ["STEAM_NEWS"],
     "space_stations": os.environ["SPACE_STATIONS"]
 }

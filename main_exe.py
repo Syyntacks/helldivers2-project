@@ -158,6 +158,22 @@ def main_program(save_history=False):
     else:
         print("\nCould not fetch or parse planet data.")
 
+
+    ### RAW WAR STATUS (planetActiveEffects, jointOperations, etc.) ###
+    war_status_url = settings.urls.get("war_status")
+    if war_status_url:
+        war_status_data = data_fetcher.fetch_data_from_url(
+            war_status_url,
+            cache_key="war_status_snapshot",
+            ttl=30,
+            save_history=save_history
+        )
+        if war_status_data:
+            active_effects = war_status_data.get("planetActiveEffects", [])
+            print(f"\nSuccessfully fetched raw war status ({len(active_effects)} active planet effects).")
+        else:
+            print("\nFailed to fetch raw war status from endpoint.")
+
     print("\n    ---- Data refresh cycle complete ----")
 
 
