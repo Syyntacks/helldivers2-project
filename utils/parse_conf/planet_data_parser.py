@@ -6,6 +6,7 @@ from conf import settings
 PLANET_URL: str = settings.urls.get("planets")  # General planet data
 PLANET_EVENTS_URL: str = settings.urls.get("planet_events")  # Planets with defence campaigns
 CAMPAIGNS_URL: str = settings.urls.get("campaigns") # Planets with liberation campaigns
+WAR_STATUS_URL: str = settings.urls.get("war_status")
 
 class PlanetParser():
     """

@@ -37,6 +37,7 @@ urls = {
     "news_feed": base_url + os.environ["NEWS_FEED"],
     "planets": base_url + os.environ["PLANETS"],
     "planet_events": base_url + os.environ["PLANET_EVENTS"],
+    "war_status": base_url + (os.environ.get("WAR_STATUS") or "raw/api/WarSeason/801/Status"),
     "updates": os.environ["STEAM_NEWS"],
     "space_stations": os.environ["SPACE_STATIONS"]
 }
