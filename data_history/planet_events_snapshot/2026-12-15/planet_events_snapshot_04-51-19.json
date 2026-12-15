@@ -1,0 +1,161 @@
+[
+    {
+        "index": 65,
+        "name": "BOREA",
+        "sector": "Sagan",
+        "biome": {
+            "name": "Icy Glaciers",
+            "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+        },
+        "hazards": [
+            {
+                "name": "Blizzards",
+                "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+            }
+        ],
+        "hash": 3293929397,
+        "position": {
+            "x": -0.31756774,
+            "y": 0.13179255
+        },
+        "waypoints": [
+            108
+        ],
+        "maxHealth": 1000000,
+        "health": 1000000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5783,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 667021,
+            "maxHealth": 700000,
+            "startTime": "2026-12-14T16:28:14Z",
+            "endTime": "2026-12-15T16:28:14Z",
+            "campaignId": 51822,
+            "jointOperationIds": [
+                5783
+            ]
+        },
+        "statistics": {
+            "missionsWon": 2989713,
+            "missionsLost": 240110,
+            "missionTime": 9936345370,
+            "terminidKills": 35417,
+            "automatonKills": 872561825,
+            "illuminateKills": 1366,
+            "bulletsFired": 5130129410,
+            "bulletsHit": 5405302548,
+            "timePlayed": 9936345370,
+            "deaths": 21563705,
+            "revives": 0,
+            "friendlies": 2423985,
+            "missionSuccessRate": 92,
+            "accuracy": 100,
+            "playerCount": 1403
+        },
+        "attacking": [
+            66
+        ],
+        "regions": []
+    },
+    {
+        "index": 198,
+        "name": "MARFARK",
+        "sector": "Andromeda",
+        "biome": {
+            "name": "Icy Glaciers",
+            "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+        },
+        "hazards": [
+            {
+                "name": "Blizzards",
+                "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+            }
+        ],
+        "hash": 2831860380,
+        "position": {
+            "x": -0.43697178,
+            "y": 0.3259796
+        },
+        "waypoints": [
+            110,
+            113,
+            199,
+            200
+        ],
+        "maxHealth": 2600000,
+        "health": 2600000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5782,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1278216,
+            "maxHealth": 1300000,
+            "startTime": "2026-12-14T15:32:14Z",
+            "endTime": "2026-12-15T15:32:14Z",
+            "campaignId": 51821,
+            "jointOperationIds": [
+                5782
+            ]
+        },
+        "statistics": {
+            "missionsWon": 19528072,
+            "missionsLost": 2214802,
+            "missionTime": 72351196530,
+            "terminidKills": 20795,
+            "automatonKills": 5655262196,
+            "illuminateKills": 4535,
+            "bulletsFired": 32684247854,
+            "bulletsHit": 35140518324,
+            "timePlayed": 72351196530,
+            "deaths": 170241603,
+            "revives": 0,
+            "friendlies": 16793378,
+            "missionSuccessRate": 89,
+            "accuracy": 100,
+            "playerCount": 3027
+        },
+        "attacking": [
+            199,
+            110,
+            200,
+            113
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 1878476075,
+                "name": "TECHNOLOCKIA ALLATEED",
+                "description": "null",
+                "health": 1000000,
+                "maxHealth": 1000000,
+                "size": "Settlement",
+                "regenPerSecond": 2.7777777,
+                "availabilityFactor": 0.58755887,
+                "isAvailable": true,
+                "players": 683
+            },
+            {
+                "id": 1,
+                "hash": 3644870667,
+                "name": "DOGTOWN",
+                "description": "null",
+                "health": 600000,
+                "maxHealth": 600000,
+                "size": "MegaCity",
+                "regenPerSecond": 1.6666666,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 674
+            }
+        ]
+    }
+]
