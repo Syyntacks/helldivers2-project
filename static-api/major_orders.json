@@ -1,16 +1,15 @@
 [
   {
-    "orderId": 1718331013,
-    "orderExpires": "2026-12-15T10:54:31.208978+00:00",
+    "orderId": 2806738706,
+    "orderExpires": "2026-12-21T11:07:44.127464+00:00",
     "orderType": "4",
     "orderTypeName": "CompleteObjs",
     "orderTitle": "MAJOR ORDER",
-    "orderBriefing": "Hold one of two designated planets in order to impede the Automaton Armada\u2019s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
+    "orderBriefing": "Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their biomass harvesting operations.",
     "orderTaskDescr": "",
     "orderProgress": [
       1,
-      0,
-      1
+      1240052
     ],
     "tasks": [
       {
@@ -19,32 +18,22 @@
         "factionId": null,
         "enemyId": null,
         "goal": 1,
-        "targetName": "DUMA TYR",
-        "targetPlanetId": 111,
+        "targetName": "EMERIA",
+        "targetPlanetId": 42,
         "progress": 1
       },
       {
-        "type": "13",
-        "typeName": "Hold",
-        "factionId": null,
+        "type": "7",
+        "typeName": "Extract",
+        "factionId": 3,
         "enemyId": null,
-        "goal": 1,
-        "targetName": "TARSH",
-        "targetPlanetId": 67,
-        "progress": 0
-      },
-      {
-        "type": "11",
-        "typeName": "Liberate",
-        "factionId": null,
-        "enemyId": null,
-        "goal": 1,
-        "targetName": "VERNEN WELLS",
-        "targetPlanetId": 112,
-        "progress": 1
+        "goal": 9000000,
+        "targetName": "Super Earth",
+        "targetPlanetId": 0,
+        "progress": 1240052
       }
     ],
     "rewardType": "1",
-    "rewardsAmount": "45"
+    "rewardsAmount": "55"
   }
 ]

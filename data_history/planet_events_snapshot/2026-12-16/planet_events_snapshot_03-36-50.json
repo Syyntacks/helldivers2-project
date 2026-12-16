@@ -1,0 +1,92 @@
+[
+    {
+        "index": 245,
+        "name": "WASAT",
+        "sector": "Ymir",
+        "biome": {
+            "name": "Acidic Badlands",
+            "description": "Dense, toxic fumes from deep within the planet's crust seep out of cracks in the earth and coat the ground in a sickly haze."
+        },
+        "hazards": [
+            {
+                "name": "Acid Storms",
+                "description": "Corrosive acid storms temporarily reduce armor effectiveness for both enemy and friendly units."
+            }
+        ],
+        "hash": 3825459240,
+        "position": {
+            "x": -0.6519177,
+            "y": 0.45428553
+        },
+        "waypoints": [],
+        "maxHealth": 2000000,
+        "health": 2000000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5785,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1091846,
+            "maxHealth": 1100000,
+            "startTime": "2026-12-15T22:28:42Z",
+            "endTime": "2026-12-17T22:28:42Z",
+            "campaignId": 51824,
+            "jointOperationIds": [
+                5785
+            ]
+        },
+        "statistics": {
+            "missionsWon": 2127727,
+            "missionsLost": 206107,
+            "missionTime": 7642319839,
+            "terminidKills": 21,
+            "automatonKills": 612083407,
+            "illuminateKills": 14948,
+            "bulletsFired": 3598104764,
+            "bulletsHit": 3730224578,
+            "timePlayed": 7642319839,
+            "deaths": 18451461,
+            "revives": 0,
+            "friendlies": 1860966,
+            "missionSuccessRate": 91,
+            "accuracy": 100,
+            "playerCount": 1894
+        },
+        "attacking": [
+            201,
+            249,
+            246
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 4264188855,
+                "name": "MIRAGE",
+                "description": "null",
+                "health": 400000,
+                "maxHealth": 400000,
+                "size": "City",
+                "regenPerSecond": 1.1111112,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 738
+            },
+            {
+                "id": 1,
+                "hash": 2563609963,
+                "name": "DRYWELL",
+                "description": "null",
+                "health": 600000,
+                "maxHealth": 600000,
+                "size": "MegaCity",
+                "regenPerSecond": 1.6666666,
+                "availabilityFactor": 0.7772531,
+                "isAvailable": false,
+                "players": 2
+            }
+        ]
+    }
+]
