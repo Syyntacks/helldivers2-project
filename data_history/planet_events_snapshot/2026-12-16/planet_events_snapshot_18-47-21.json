@@ -1,0 +1,170 @@
+[
+    {
+        "index": 42,
+        "name": "EMERIA",
+        "sector": "Kelvin",
+        "biome": {
+            "name": "Rocky Canyons",
+            "description": "This arid, rocky biome covering this world has driven the evolution of exceptionally efficient water usage in its various organisms."
+        },
+        "hazards": [
+            {
+                "name": "Tremors",
+                "description": "Frequent earthquakes stun players and enemies alike."
+            }
+        ],
+        "hash": 2243203717,
+        "position": {
+            "x": -0.2473738,
+            "y": 0.09965837
+        },
+        "waypoints": [
+            43,
+            65
+        ],
+        "maxHealth": 1600000,
+        "health": 1600000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5787,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 2669104,
+            "maxHealth": 2740000,
+            "startTime": "2026-12-16T12:28:37Z",
+            "endTime": "2026-12-18T12:28:37Z",
+            "campaignId": 51825,
+            "jointOperationIds": [
+                5787
+            ]
+        },
+        "statistics": {
+            "missionsWon": 1989365,
+            "missionsLost": 162223,
+            "missionTime": 6615854324,
+            "terminidKills": 95486,
+            "automatonKills": 493945923,
+            "illuminateKills": 0,
+            "bulletsFired": 3001987831,
+            "bulletsHit": 3000221540,
+            "timePlayed": 6615854324,
+            "deaths": 15519967,
+            "revives": 0,
+            "friendlies": 1570522,
+            "missionSuccessRate": 92,
+            "accuracy": 99,
+            "playerCount": 9644
+        },
+        "attacking": [
+            65
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 1193052974,
+                "name": "NEW ASPIRATION CITY",
+                "description": "One of 3 Maximum Security Cities. Impregnable to Tyranny; the future of the Federation.",
+                "health": 540839,
+                "maxHealth": 600000,
+                "size": "MegaCity",
+                "regenPerSecond": -0.8333333,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 4683
+            }
+        ]
+    },
+    {
+        "index": 245,
+        "name": "WASAT",
+        "sector": "Ymir",
+        "biome": {
+            "name": "Acidic Badlands",
+            "description": "Dense, toxic fumes from deep within the planet's crust seep out of cracks in the earth and coat the ground in a sickly haze."
+        },
+        "hazards": [
+            {
+                "name": "Acid Storms",
+                "description": "Corrosive acid storms temporarily reduce armor effectiveness for both enemy and friendly units."
+            }
+        ],
+        "hash": 3825459240,
+        "position": {
+            "x": -0.6519177,
+            "y": 0.45428553
+        },
+        "waypoints": [],
+        "maxHealth": 2000000,
+        "health": 2000000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5785,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1074337,
+            "maxHealth": 1100000,
+            "startTime": "2026-12-15T22:28:57Z",
+            "endTime": "2026-12-17T22:28:57Z",
+            "campaignId": 51824,
+            "jointOperationIds": [
+                5785
+            ]
+        },
+        "statistics": {
+            "missionsWon": 2135654,
+            "missionsLost": 207860,
+            "missionTime": 7675680032,
+            "terminidKills": 21,
+            "automatonKills": 615713336,
+            "illuminateKills": 14948,
+            "bulletsFired": 3610491416,
+            "bulletsHit": 3744363558,
+            "timePlayed": 7675680032,
+            "deaths": 18538782,
+            "revives": 0,
+            "friendlies": 1870937,
+            "missionSuccessRate": 91,
+            "accuracy": 100,
+            "playerCount": 341
+        },
+        "attacking": [
+            201,
+            249,
+            246
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 4264188855,
+                "name": "MIRAGE",
+                "description": "null",
+                "health": 400000,
+                "maxHealth": 400000,
+                "size": "City",
+                "regenPerSecond": 1.1111112,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 97
+            },
+            {
+                "id": 1,
+                "hash": 2563609963,
+                "name": "DRYWELL",
+                "description": "null",
+                "health": 600000,
+                "maxHealth": 600000,
+                "size": "MegaCity",
+                "regenPerSecond": 1.6666666,
+                "availabilityFactor": 0.77725,
+                "isAvailable": true,
+                "players": 29
+            }
+        ]
+    }
+]
