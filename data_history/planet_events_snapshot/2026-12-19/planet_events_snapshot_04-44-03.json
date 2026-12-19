@@ -1,0 +1,159 @@
+[
+    {
+        "index": 173,
+        "name": "GATRIA",
+        "sector": "Jin Xi",
+        "biome": {
+            "name": "Ionic Crimson",
+            "description": "A crimson algae has propagated wildly across this entire planet, coating its rocky hills with a constant red that masks the spilt blood of the heroes who defend it from tyranny."
+        },
+        "hazards": [
+            {
+                "name": "Ion Storms",
+                "description": "Ion storms intermittently disable Stratagems."
+            }
+        ],
+        "hash": 1039531899,
+        "position": {
+            "x": 0.8252936,
+            "y": -0.13200772
+        },
+        "waypoints": [
+            217,
+            218,
+            268
+        ],
+        "maxHealth": 1500000,
+        "health": 1500000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5790,
+            "eventType": 1,
+            "faction": "Terminids",
+            "health": 60266,
+            "maxHealth": 700000,
+            "startTime": "2026-12-17T08:20:59Z",
+            "endTime": "2026-12-19T08:20:59Z",
+            "campaignId": 51827,
+            "jointOperationIds": [
+                5790
+            ]
+        },
+        "statistics": {
+            "missionsWon": 22017440,
+            "missionsLost": 1522846,
+            "missionTime": 75038584749,
+            "terminidKills": 10605140722,
+            "automatonKills": 37404,
+            "illuminateKills": 10576,
+            "bulletsFired": 44921214150,
+            "bulletsHit": 52772387072,
+            "timePlayed": 75038584749,
+            "deaths": 144655678,
+            "revives": 0,
+            "friendlies": 23245326,
+            "missionSuccessRate": 93,
+            "accuracy": 100,
+            "playerCount": 10664
+        },
+        "attacking": [
+            100,
+            268
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 3964263469,
+                "name": "ALTONBURG",
+                "description": "null",
+                "health": 100000,
+                "maxHealth": 100000,
+                "size": "Settlement",
+                "regenPerSecond": 0.2777778,
+                "availabilityFactor": 1,
+                "isAvailable": false,
+                "players": 96
+            },
+            {
+                "id": 1,
+                "hash": 3067104866,
+                "name": "ERSATZ",
+                "description": "null",
+                "health": 383317,
+                "maxHealth": 400000,
+                "size": "City",
+                "regenPerSecond": 1.1111112,
+                "availabilityFactor": 0.2597256,
+                "isAvailable": true,
+                "players": 3447
+            }
+        ]
+    },
+    {
+        "index": 266,
+        "name": "MOX",
+        "sector": "Trigon",
+        "biome": {
+            "name": "Magma",
+            "description": "Constant eruptions keep this planet covered in lava flows and utterly inhospitable to Democratic life. It also makes it a treasure trove of rare minerals."
+        },
+        "hazards": [
+            {
+                "name": "None",
+                "description": "This planet's environment is not yet known, or has no environmental modifiers."
+            }
+        ],
+        "hash": 1316898847,
+        "position": {
+            "x": -0.766,
+            "y": 0.41
+        },
+        "waypoints": [
+            244,
+            246
+        ],
+        "maxHealth": 2000000,
+        "health": 2000000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5792,
+            "eventType": 1,
+            "faction": "Automaton",
+            "health": 1103582,
+            "maxHealth": 1150000,
+            "startTime": "2026-12-18T09:40:49Z",
+            "endTime": "2026-12-20T09:40:49Z",
+            "campaignId": 51829,
+            "jointOperationIds": [
+                5792
+            ]
+        },
+        "statistics": {
+            "missionsWon": 4209322,
+            "missionsLost": 687005,
+            "missionTime": 16858074737,
+            "terminidKills": 76220,
+            "automatonKills": 1438025339,
+            "illuminateKills": 9813,
+            "bulletsFired": 9505671904,
+            "bulletsHit": 9922627488,
+            "timePlayed": 16858074737,
+            "deaths": 40589281,
+            "revives": 0,
+            "friendlies": 4492165,
+            "missionSuccessRate": 85,
+            "accuracy": 100,
+            "playerCount": 9116
+        },
+        "attacking": [
+            246
+        ],
+        "regions": []
+    }
+]
