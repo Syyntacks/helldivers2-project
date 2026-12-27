@@ -1,0 +1,108 @@
+[
+    {
+        "index": 141,
+        "name": "ALATHFAR XI",
+        "sector": "Akira",
+        "biome": {
+            "name": "Icy Glaciers",
+            "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+        },
+        "hazards": [
+            {
+                "name": "Blizzards",
+                "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+            }
+        ],
+        "hash": 1297056046,
+        "position": {
+            "x": -0.12159955,
+            "y": -0.5161287
+        },
+        "waypoints": [
+            140,
+            142,
+            185
+        ],
+        "maxHealth": 2200000,
+        "health": 2200000,
+        "disabled": false,
+        "initialOwner": "Humans",
+        "currentOwner": "Humans",
+        "regenPerSecond": 0,
+        "event": {
+            "id": 5803,
+            "eventType": 1,
+            "faction": "Illuminate",
+            "health": 876497,
+            "maxHealth": 950000,
+            "startTime": "2026-12-25T12:39:12Z",
+            "endTime": "2026-12-27T12:39:12Z",
+            "campaignId": 51848,
+            "jointOperationIds": [
+                5803
+            ]
+        },
+        "statistics": {
+            "missionsWon": 547919,
+            "missionsLost": 46633,
+            "missionTime": 2344831226,
+            "terminidKills": 5343,
+            "automatonKills": 0,
+            "illuminateKills": 379550300,
+            "bulletsFired": 1623272869,
+            "bulletsHit": 1610403110,
+            "timePlayed": 2344831226,
+            "deaths": 3758066,
+            "revives": 0,
+            "friendlies": 728303,
+            "missionSuccessRate": 92,
+            "accuracy": 99,
+            "playerCount": 1200
+        },
+        "attacking": [
+            140,
+            185
+        ],
+        "regions": [
+            {
+                "id": 0,
+                "hash": 483548446,
+                "name": null,
+                "description": null,
+                "health": 400000,
+                "maxHealth": 400000,
+                "size": "City",
+                "regenPerSecond": 1.1111112,
+                "availabilityFactor": 0.5532,
+                "isAvailable": true,
+                "players": 5
+            },
+            {
+                "id": 1,
+                "hash": 1338066975,
+                "name": "WORKSONG",
+                "description": "null",
+                "health": 199996,
+                "maxHealth": 200000,
+                "size": "Town",
+                "regenPerSecond": 0.5555556,
+                "availabilityFactor": 0.49038,
+                "isAvailable": true,
+                "players": 444
+            },
+            {
+                "id": 2,
+                "hash": 3896987202,
+                "name": "SEVERITY",
+                "description": "null",
+                "health": 600000,
+                "maxHealth": 600000,
+                "size": "MegaCity",
+                "regenPerSecond": 1.6666666,
+                "availabilityFactor": 1,
+                "isAvailable": true,
+                "players": 122
+            }
+        ]
+    }
+]
