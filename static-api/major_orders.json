@@ -1,15 +1,15 @@
 [
   {
-    "orderId": 3805499761,
-    "orderExpires": "2026-12-30T18:27:54.004066+00:00",
+    "orderId": 3487111600,
+    "orderExpires": "2027-01-04T19:07:08.544684+00:00",
     "orderType": "4",
     "orderTypeName": "CompleteObjs",
     "orderTitle": "MAJOR ORDER",
-    "orderBriefing": "Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified planet to destroy enemy Mega Factories.",
+    "orderBriefing": "Liberate one of the designated planets in order to procure critical payload reserves and enable fleetwide Buzzard Bomber deployment. The planet secured will determine which specialized payload is manufactured.",
     "orderTaskDescr": "",
     "orderProgress": [
       0,
-      1252525
+      0
     ],
     "tasks": [
       {
@@ -18,22 +18,22 @@
         "factionId": null,
         "enemyId": null,
         "goal": 1,
-        "targetName": "CHARBAL-VII",
-        "targetPlanetId": 156,
+        "targetName": "WASAT",
+        "targetPlanetId": 245,
         "progress": 0
       },
       {
-        "type": "7",
-        "typeName": "Extract",
-        "factionId": 3,
+        "type": "11",
+        "typeName": "Liberate",
+        "factionId": null,
         "enemyId": null,
-        "goal": 1252525,
-        "targetName": "CHARON PRIME",
-        "targetPlanetId": 157,
-        "progress": 1252525
+        "goal": 1,
+        "targetName": "MATAR BAY",
+        "targetPlanetId": 200,
+        "progress": 0
       }
     ],
     "rewardType": "1",
-    "rewardsAmount": "45"
+    "rewardsAmount": "55"
   }
 ]
