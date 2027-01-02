@@ -1,0 +1,2784 @@
+[
+    {
+        "id": 51428,
+        "planet": {
+            "index": 259,
+            "name": "OMICRON",
+            "sector": "L'estrade",
+            "biome": {
+                "name": "Hive World",
+                "description": "This planet has been completely infested by the Terminids, transformed inside and out into a hive of Tyranny."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 3966660905,
+            "position": {
+                "x": 0.6838866,
+                "y": 0.48672357
+            },
+            "waypoints": [
+                212,
+                258
+            ],
+            "maxHealth": 3000000,
+            "health": 3000000,
+            "disabled": false,
+            "initialOwner": "Terminids",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 27.777779,
+            "event": null,
+            "statistics": {
+                "missionsWon": 11053676,
+                "missionsLost": 1618671,
+                "missionTime": 47197118586,
+                "terminidKills": 5518184229,
+                "automatonKills": 49998,
+                "illuminateKills": 74414,
+                "bulletsFired": 31860654779,
+                "bulletsHit": 37373410548,
+                "timePlayed": 47197118586,
+                "deaths": 115040081,
+                "revives": 0,
+                "friendlies": 13174551,
+                "missionSuccessRate": 87,
+                "accuracy": 100,
+                "playerCount": 1080
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 5,
+        "faction": "Humans"
+    },
+    {
+        "id": 51477,
+        "planet": {
+            "index": 90,
+            "name": "VALMOX",
+            "sector": "Rictus",
+            "biome": {
+                "name": "Ionic Crimson",
+                "description": "A crimson algae has propagated wildly across this entire planet, coating its rocky hills with a constant red that masks the spilt blood of the heroes who defend it from tyranny."
+            },
+            "hazards": [
+                {
+                    "name": "Ion Storms",
+                    "description": "Ion storms intermittently disable Stratagems."
+                }
+            ],
+            "hash": 1922612740,
+            "position": {
+                "x": 0.18610376,
+                "y": -0.381078
+            },
+            "waypoints": [
+                89
+            ],
+            "maxHealth": 1900000,
+            "health": 1900000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 3436494,
+                "missionsLost": 378948,
+                "missionTime": 10739292080,
+                "terminidKills": 4132,
+                "automatonKills": 4142,
+                "illuminateKills": 1324508841,
+                "bulletsFired": 12000150680,
+                "bulletsHit": 10619075404,
+                "timePlayed": 10739292080,
+                "deaths": 24132992,
+                "revives": 0,
+                "friendlies": 2964384,
+                "missionSuccessRate": 90,
+                "accuracy": 88,
+                "playerCount": 162
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 1713282699,
+                    "name": "REBELSGRAVE",
+                    "description": "null",
+                    "health": 100000,
+                    "maxHealth": 100000,
+                    "size": "Settlement",
+                    "regenPerSecond": 0.2777778,
+                    "availabilityFactor": 0.75115,
+                    "isAvailable": false,
+                    "players": 0
+                },
+                {
+                    "id": 1,
+                    "hash": 438247765,
+                    "name": "REFORMED-BY-TRUTH",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 25
+                },
+                {
+                    "id": 2,
+                    "hash": 3363260441,
+                    "name": "OBEDIENCE",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.15228,
+                    "isAvailable": false,
+                    "players": 0
+                }
+            ]
+        },
+        "type": 0,
+        "count": 12,
+        "faction": "Humans"
+    },
+    {
+        "id": 51485,
+        "planet": {
+            "index": 114,
+            "name": "AURORA BAY",
+            "sector": "Valdis",
+            "biome": {
+                "name": "Tundra",
+                "description": "A perennially chilly climate has allowed short, colorful shrubs to flourish across this planet's surface."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 975759959,
+            "position": {
+                "x": -0.44310373,
+                "y": 0.599078
+            },
+            "waypoints": [
+                159
+            ],
+            "maxHealth": 1600000,
+            "health": 1600000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 13.888889,
+            "event": null,
+            "statistics": {
+                "missionsWon": 6377425,
+                "missionsLost": 1009467,
+                "missionTime": 23287188551,
+                "terminidKills": 8321,
+                "automatonKills": 1557996171,
+                "illuminateKills": 24071,
+                "bulletsFired": 8588933956,
+                "bulletsHit": 9405720780,
+                "timePlayed": 23287188551,
+                "deaths": 58068232,
+                "revives": 0,
+                "friendlies": 4748406,
+                "missionSuccessRate": 86,
+                "accuracy": 100,
+                "playerCount": 63
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 2033316867,
+                    "name": "BATU BELIG",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.57685,
+                    "isAvailable": false,
+                    "players": 0
+                },
+                {
+                    "id": 1,
+                    "hash": 2903117961,
+                    "name": "EAGLEMOUNT",
+                    "description": "null",
+                    "health": 200000,
+                    "maxHealth": 200000,
+                    "size": "Town",
+                    "regenPerSecond": 0.5555556,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 15
+                }
+            ]
+        },
+        "type": 0,
+        "count": 2,
+        "faction": "Humans"
+    },
+    {
+        "id": 51489,
+        "planet": {
+            "index": 205,
+            "name": "MERGA IV",
+            "sector": "Valdis",
+            "biome": {
+                "name": "Haunted Swamp",
+                "description": "Squelching mud, twisting roots; the odor of rot and anarchy. A teeming, endless morass."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 319528443,
+            "position": {
+                "x": -0.32600746,
+                "y": 0.7472937
+            },
+            "waypoints": [
+                204
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 19.444445,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1692419,
+                "missionsLost": 271551,
+                "missionTime": 5491492975,
+                "terminidKills": 41751,
+                "automatonKills": 345873859,
+                "illuminateKills": 1858,
+                "bulletsFired": 2040118861,
+                "bulletsHit": 2237576958,
+                "timePlayed": 5491492975,
+                "deaths": 11631474,
+                "revives": 0,
+                "friendlies": 1396265,
+                "missionSuccessRate": 86,
+                "accuracy": 100,
+                "playerCount": 37
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 1,
+        "faction": "Humans"
+    },
+    {
+        "id": 51514,
+        "planet": {
+            "index": 181,
+            "name": "HESOE PRIME",
+            "sector": "Rigel",
+            "biome": {
+                "name": "Icy Glaciers",
+                "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+            },
+            "hazards": [
+                {
+                    "name": "Blizzards",
+                    "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 1581052380,
+            "position": {
+                "x": 0.3589587,
+                "y": -0.73933494
+            },
+            "waypoints": [
+                224
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 11.111111,
+            "event": null,
+            "statistics": {
+                "missionsWon": 2878095,
+                "missionsLost": 275137,
+                "missionTime": 10711137659,
+                "terminidKills": 9477,
+                "automatonKills": 50110,
+                "illuminateKills": 1362213009,
+                "bulletsFired": 8207772630,
+                "bulletsHit": 8764775820,
+                "timePlayed": 10711137659,
+                "deaths": 21557400,
+                "revives": 0,
+                "friendlies": 3221829,
+                "missionSuccessRate": 91,
+                "accuracy": 100,
+                "playerCount": 20
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 11,
+        "faction": "Humans"
+    },
+    {
+        "id": 51539,
+        "planet": {
+            "index": 231,
+            "name": "SIEMNOT",
+            "sector": "Xi Tauri",
+            "biome": {
+                "name": "Ionic Jungle",
+                "description": "The strange subversion of photosynthesis that sustains the oddly-hued flora that flourishes on this planet remains an intriguing mystery to Super Earth's greatest exo-biologists."
+            },
+            "hazards": [
+                {
+                    "name": "Ion Storms",
+                    "description": "Ion storms intermittently disable Stratagems."
+                }
+            ],
+            "hash": 3472221087,
+            "position": {
+                "x": -0.44250628,
+                "y": -0.76256365
+            },
+            "waypoints": [
+                230
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1926273,
+                "missionsLost": 281358,
+                "missionTime": 7448114055,
+                "terminidKills": 5355,
+                "automatonKills": 5961,
+                "illuminateKills": 1356197959,
+                "bulletsFired": 6621363691,
+                "bulletsHit": 6563679262,
+                "timePlayed": 7448114055,
+                "deaths": 15773248,
+                "revives": 0,
+                "friendlies": 2678536,
+                "missionSuccessRate": 87,
+                "accuracy": 99,
+                "playerCount": 112
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 5,
+        "faction": "Humans"
+    },
+    {
+        "id": 51579,
+        "planet": {
+            "index": 92,
+            "name": "GRAFMERE",
+            "sector": "Rictus",
+            "biome": {
+                "name": "Boneyard",
+                "description": "Ice and moss-covered rock can be found across most of the surface of this planet."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 3602852408,
+            "position": {
+                "x": 0.06113215,
+                "y": -0.40526026
+            },
+            "waypoints": [
+                91
+            ],
+            "maxHealth": 2100000,
+            "health": 2100000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 2688441,
+                "missionsLost": 338285,
+                "missionTime": 7657401554,
+                "terminidKills": 10733,
+                "automatonKills": 1514,
+                "illuminateKills": 899062951,
+                "bulletsFired": 5219264967,
+                "bulletsHit": 5375978972,
+                "timePlayed": 7657401554,
+                "deaths": 19050216,
+                "revives": 0,
+                "friendlies": 2118049,
+                "missionSuccessRate": 88,
+                "accuracy": 100,
+                "playerCount": 105
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 1897395642,
+                    "name": "GRAFSART",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 41
+                },
+                {
+                    "id": 1,
+                    "hash": 3626214155,
+                    "name": "GRAFSWALLIT",
+                    "description": "null",
+                    "health": 100000,
+                    "maxHealth": 100000,
+                    "size": "Settlement",
+                    "regenPerSecond": 0.2777778,
+                    "availabilityFactor": 0.53325,
+                    "isAvailable": false,
+                    "players": 0
+                },
+                {
+                    "id": 2,
+                    "hash": 3851016682,
+                    "name": "GRAFSEAD",
+                    "description": "null",
+                    "health": 600000,
+                    "maxHealth": 600000,
+                    "size": "MegaCity",
+                    "regenPerSecond": 1.6666666,
+                    "availabilityFactor": 0.43317,
+                    "isAvailable": false,
+                    "players": 0
+                }
+            ]
+        },
+        "type": 0,
+        "count": 5,
+        "faction": "Humans"
+    },
+    {
+        "id": 51589,
+        "planet": {
+            "index": 159,
+            "name": "CHOOHE",
+            "sector": "Lacaille",
+            "biome": {
+                "name": "Desert Dunes",
+                "description": "A blazing-hot desert planet, its rocky mesas are the sole interruptions to the endless sea of dunes."
+            },
+            "hazards": [
+                {
+                    "name": "Sandstorms",
+                    "description": "Dense sandstorms reduce mobility and greatly reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 1159313659,
+            "position": {
+                "x": -0.3992379,
+                "y": 0.5128745
+            },
+            "waypoints": [
+                160,
+                203
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 6.9444447,
+            "event": null,
+            "statistics": {
+                "missionsWon": 6287540,
+                "missionsLost": 800347,
+                "missionTime": 21859094570,
+                "terminidKills": 2717,
+                "automatonKills": 1536334488,
+                "illuminateKills": 2032,
+                "bulletsFired": 7640990864,
+                "bulletsHit": 8352757310,
+                "timePlayed": 21859094570,
+                "deaths": 46321556,
+                "revives": 0,
+                "friendlies": 4984880,
+                "missionSuccessRate": 88,
+                "accuracy": 100,
+                "playerCount": 181
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 13,
+        "faction": "Humans"
+    },
+    {
+        "id": 51606,
+        "planet": {
+            "index": 224,
+            "name": "RD-4",
+            "sector": "Rigel",
+            "biome": {
+                "name": "Moon",
+                "description": "A rocky, lonely moon with extremely valuable mineral deposits underneath the surface."
+            },
+            "hazards": [
+                {
+                    "name": "Meteor Storms",
+                    "description": "Meteors impact the surface causing massive damage."
+                }
+            ],
+            "hash": 3659425534,
+            "position": {
+                "x": 0.29350623,
+                "y": -0.8715637
+            },
+            "waypoints": [
+                181,
+                225
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1536685,
+                "missionsLost": 178102,
+                "missionTime": 5145734403,
+                "terminidKills": 15215,
+                "automatonKills": 7303,
+                "illuminateKills": 665020777,
+                "bulletsFired": 3643148255,
+                "bulletsHit": 3589490138,
+                "timePlayed": 5145734403,
+                "deaths": 10699184,
+                "revives": 0,
+                "friendlies": 1495533,
+                "missionSuccessRate": 89,
+                "accuracy": 98,
+                "playerCount": 62
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 10,
+        "faction": "Humans"
+    },
+    {
+        "id": 51627,
+        "planet": {
+            "index": 70,
+            "name": "BLISTICA",
+            "sector": "Gellert",
+            "biome": {
+                "name": "Scorched Moor",
+                "description": "Scorching temperatures, high winds, and low precipitation cause a near-constant cycle of fires to sweep this planet, punctuated by short bursts of lush rebirth between infernos."
+            },
+            "hazards": [
+                {
+                    "name": "Fire Tornadoes",
+                    "description": "Planet is ravaged by deadly fire tornadoes."
+                }
+            ],
+            "hash": 4206815834,
+            "position": {
+                "x": -0.1716316,
+                "y": 0.8050751
+            },
+            "waypoints": [
+                207,
+                253
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 6.9444447,
+            "event": null,
+            "statistics": {
+                "missionsWon": 2092618,
+                "missionsLost": 247746,
+                "missionTime": 7495791646,
+                "terminidKills": 4618,
+                "automatonKills": 520427877,
+                "illuminateKills": 195,
+                "bulletsFired": 2633204445,
+                "bulletsHit": 2868406500,
+                "timePlayed": 7495791646,
+                "deaths": 16427957,
+                "revives": 0,
+                "friendlies": 1553810,
+                "missionSuccessRate": 89,
+                "accuracy": 100,
+                "playerCount": 48
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 9,
+        "faction": "Humans"
+    },
+    {
+        "id": 51678,
+        "planet": {
+            "index": 225,
+            "name": "ROGUE 5",
+            "sector": "Rigel",
+            "biome": {
+                "name": "Volcanic Jungle",
+                "description": "Abundant with life, this wet planet is covered in deep oceans, thick forests, and tall grasses."
+            },
+            "hazards": [
+                {
+                    "name": "Volcanic Activity",
+                    "description": "Volcanoes throw burning rocks around this planet."
+                }
+            ],
+            "hash": 433678065,
+            "position": {
+                "x": 0.14809287,
+                "y": -0.91152894
+            },
+            "waypoints": [
+                227
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 178583,
+                "missionsLost": 32360,
+                "missionTime": 611083202,
+                "terminidKills": 2251,
+                "automatonKills": 1403,
+                "illuminateKills": 85234532,
+                "bulletsFired": 424583576,
+                "bulletsHit": 423784852,
+                "timePlayed": 611083202,
+                "deaths": 1528547,
+                "revives": 0,
+                "friendlies": 202395,
+                "missionSuccessRate": 84,
+                "accuracy": 99,
+                "playerCount": 3
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 6,
+        "faction": "Humans"
+    },
+    {
+        "id": 51680,
+        "planet": {
+            "index": 140,
+            "name": "ALARAPH",
+            "sector": "Akira",
+            "biome": {
+                "name": "Deadlands",
+                "description": "The lifeless grey of this planet is interrupted only by the violet flowers that grow from strange, parasitic outcroppings."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 2830340410,
+            "position": {
+                "x": -0.03489475,
+                "y": -0.54864734
+            },
+            "waypoints": [],
+            "maxHealth": 1800000,
+            "health": 410448,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 0.00027777778,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4688827,
+                "missionsLost": 545897,
+                "missionTime": 17196801333,
+                "terminidKills": 2393,
+                "automatonKills": 2789,
+                "illuminateKills": 2263999277,
+                "bulletsFired": 14227468462,
+                "bulletsHit": 14373905470,
+                "timePlayed": 17196801333,
+                "deaths": 34501959,
+                "revives": 0,
+                "friendlies": 5435665,
+                "missionSuccessRate": 89,
+                "accuracy": 100,
+                "playerCount": 550
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 2876102528,
+                    "name": "PERMACURIS",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.81363,
+                    "isAvailable": true,
+                    "players": 123
+                },
+                {
+                    "id": 1,
+                    "hash": 1143862620,
+                    "name": "HANGAR 6",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 49
+                }
+            ]
+        },
+        "type": 0,
+        "count": 12,
+        "faction": "Humans"
+    },
+    {
+        "id": 51683,
+        "planet": {
+            "index": 182,
+            "name": "HEZE BAY",
+            "sector": "Hanzo",
+            "biome": {
+                "name": "Desert Dunes",
+                "description": "A blazing-hot desert planet, its rocky mesas are the sole interruptions to the endless sea of dunes."
+            },
+            "hazards": [
+                {
+                    "name": "Sandstorms",
+                    "description": "Dense sandstorms reduce mobility and greatly reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 4182360890,
+            "position": {
+                "x": 0.04742095,
+                "y": -0.64221954
+            },
+            "waypoints": [
+                138,
+                226
+            ],
+            "maxHealth": 1800000,
+            "health": 1800000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 3614336,
+                "missionsLost": 323473,
+                "missionTime": 12477390644,
+                "terminidKills": 5758,
+                "automatonKills": 48203,
+                "illuminateKills": 1515363167,
+                "bulletsFired": 9151445205,
+                "bulletsHit": 9671139070,
+                "timePlayed": 12477390644,
+                "deaths": 24931663,
+                "revives": 0,
+                "friendlies": 3549880,
+                "missionSuccessRate": 91,
+                "accuracy": 100,
+                "playerCount": 165
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 472831334,
+                    "name": "UNANIMITY",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 30
+                },
+                {
+                    "id": 1,
+                    "hash": 874781515,
+                    "name": "UNISON",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.59353,
+                    "isAvailable": false,
+                    "players": 1
+                }
+            ]
+        },
+        "type": 0,
+        "count": 11,
+        "faction": "Humans"
+    },
+    {
+        "id": 51705,
+        "planet": {
+            "index": 158,
+            "name": "CHOEPESSA IV",
+            "sector": "Trigon",
+            "biome": {
+                "name": "Boneyard",
+                "description": "Ice and moss-covered rock can be found across most of the surface of this planet."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 2564387350,
+            "position": {
+                "x": -0.7044093,
+                "y": 0.25667855
+            },
+            "waypoints": [
+                242,
+                244
+            ],
+            "maxHealth": 3200000,
+            "health": 3200000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 5.5555553,
+            "event": null,
+            "statistics": {
+                "missionsWon": 17701835,
+                "missionsLost": 1280013,
+                "missionTime": 59219080906,
+                "terminidKills": 12354,
+                "automatonKills": 4907565489,
+                "illuminateKills": 2645,
+                "bulletsFired": 25245123188,
+                "bulletsHit": 27318748216,
+                "timePlayed": 59219080906,
+                "deaths": 124126708,
+                "revives": 0,
+                "friendlies": 12210479,
+                "missionSuccessRate": 93,
+                "accuracy": 100,
+                "playerCount": 302
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 4121418923,
+                    "name": "HILJAISUUS",
+                    "description": "null",
+                    "health": 200000,
+                    "maxHealth": 200000,
+                    "size": "Town",
+                    "regenPerSecond": 0.5555556,
+                    "availabilityFactor": 0.26124,
+                    "isAvailable": false,
+                    "players": 2
+                },
+                {
+                    "id": 1,
+                    "hash": 400630653,
+                    "name": "KALASATAMA",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 29
+                },
+                {
+                    "id": 2,
+                    "hash": 1017291850,
+                    "name": "YDINKESKUSTA",
+                    "description": "null",
+                    "health": 600000,
+                    "maxHealth": 600000,
+                    "size": "MegaCity",
+                    "regenPerSecond": 1.6666666,
+                    "availabilityFactor": 0.63008,
+                    "isAvailable": false,
+                    "players": 0
+                },
+                {
+                    "id": 3,
+                    "hash": 3732722501,
+                    "name": "EVOLUTION PLATS",
+                    "description": "null",
+                    "health": 1000000,
+                    "maxHealth": 1000000,
+                    "size": "Settlement",
+                    "regenPerSecond": 4.1666665,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 31
+                }
+            ]
+        },
+        "type": 0,
+        "count": 15,
+        "faction": "Humans"
+    },
+    {
+        "id": 51711,
+        "planet": {
+            "index": 262,
+            "name": "K",
+            "sector": "Trigon",
+            "biome": {
+                "name": "Magma",
+                "description": "Constant eruptions keep this planet covered in lava flows and utterly inhospitable to Democratic life. It also makes it a treasure trove of rare minerals."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 1143730827,
+            "position": {
+                "x": -0.657,
+                "y": 0.33
+            },
+            "waypoints": [
+                158,
+                244
+            ],
+            "maxHealth": 2000000,
+            "health": 2000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 6.9444447,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4272872,
+                "missionsLost": 715285,
+                "missionTime": 16826706746,
+                "terminidKills": 162993,
+                "automatonKills": 1444611853,
+                "illuminateKills": 201039,
+                "bulletsFired": 9992715142,
+                "bulletsHit": 10444593598,
+                "timePlayed": 16826706746,
+                "deaths": 41650224,
+                "revives": 0,
+                "friendlies": 4361874,
+                "missionSuccessRate": 85,
+                "accuracy": 100,
+                "playerCount": 23
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 7,
+        "faction": "Humans"
+    },
+    {
+        "id": 51722,
+        "planet": {
+            "index": 187,
+            "name": "KHANDARK",
+            "sector": "Guang",
+            "biome": {
+                "name": "Haunted Swamp",
+                "description": "Squelching mud, twisting roots; the odor of rot and anarchy. A teeming, endless morass."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 1697634205,
+            "position": {
+                "x": -0.37284753,
+                "y": -0.5306474
+            },
+            "waypoints": [
+                143,
+                233
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 284665,
+                "missionsLost": 35940,
+                "missionTime": 1038831414,
+                "terminidKills": 81,
+                "automatonKills": 75493,
+                "illuminateKills": 150367823,
+                "bulletsFired": 710378734,
+                "bulletsHit": 679832218,
+                "timePlayed": 1038831414,
+                "deaths": 1875249,
+                "revives": 0,
+                "friendlies": 358498,
+                "missionSuccessRate": 88,
+                "accuracy": 95,
+                "playerCount": 7
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 7,
+        "faction": "Humans"
+    },
+    {
+        "id": 51731,
+        "planet": {
+            "index": 229,
+            "name": "SETIA",
+            "sector": "Omega",
+            "biome": {
+                "name": "Haunted Swamp",
+                "description": "Squelching mud, twisting roots; the odor of rot and anarchy. A teeming, endless morass."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 449319042,
+            "position": {
+                "x": -0.16047508,
+                "y": -0.85416216
+            },
+            "waypoints": [
+                99,
+                184,
+                230
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 334922,
+                "missionsLost": 52811,
+                "missionTime": 1210461252,
+                "terminidKills": 1171,
+                "automatonKills": 542,
+                "illuminateKills": 182241294,
+                "bulletsFired": 897346425,
+                "bulletsHit": 879970722,
+                "timePlayed": 1210461252,
+                "deaths": 2601996,
+                "revives": 0,
+                "friendlies": 417709,
+                "missionSuccessRate": 86,
+                "accuracy": 98,
+                "playerCount": 17
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 8,
+        "faction": "Humans"
+    },
+    {
+        "id": 51739,
+        "planet": {
+            "index": 203,
+            "name": "MENKENT",
+            "sector": "Hydra",
+            "biome": {
+                "name": "Scorched Moor",
+                "description": "Scorching temperatures, high winds, and low precipitation cause a near-constant cycle of fires to sweep this planet, punctuated by short bursts of lush rebirth between infernos."
+            },
+            "hazards": [
+                {
+                    "name": "Fire Tornadoes",
+                    "description": "Planet is ravaged by deadly fire tornadoes."
+                }
+            ],
+            "hash": 3161413384,
+            "position": {
+                "x": -0.31501773,
+                "y": 0.4560387
+            },
+            "waypoints": [
+                112,
+                160,
+                194
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 11.111111,
+            "event": null,
+            "statistics": {
+                "missionsWon": 13427918,
+                "missionsLost": 1889189,
+                "missionTime": 46710225883,
+                "terminidKills": 4432,
+                "automatonKills": 3250138754,
+                "illuminateKills": 9120,
+                "bulletsFired": 19949353152,
+                "bulletsHit": 20681385822,
+                "timePlayed": 46710225883,
+                "deaths": 126153906,
+                "revives": 0,
+                "friendlies": 11391180,
+                "missionSuccessRate": 87,
+                "accuracy": 100,
+                "playerCount": 81
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 18,
+        "faction": "Humans"
+    },
+    {
+        "id": 51747,
+        "planet": {
+            "index": 242,
+            "name": "USTOTU",
+            "sector": "Trigon",
+            "biome": {
+                "name": "Desert Cliffs",
+                "description": "A desert planet prone to unpredictable and dangerous sand twisters."
+            },
+            "hazards": [
+                {
+                    "name": "Tremors",
+                    "description": "Frequent earthquakes stun players and enemies alike."
+                }
+            ],
+            "hash": 260933067,
+            "position": {
+                "x": -0.806865,
+                "y": 0.20750636
+            },
+            "waypoints": [
+                240,
+                243
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 5012647,
+                "missionsLost": 623173,
+                "missionTime": 9785798875,
+                "terminidKills": 21056,
+                "automatonKills": 830068111,
+                "illuminateKills": 120,
+                "bulletsFired": 4323512804,
+                "bulletsHit": 4556046766,
+                "timePlayed": 9785798875,
+                "deaths": 29131976,
+                "revives": 0,
+                "friendlies": 2995000,
+                "missionSuccessRate": 88,
+                "accuracy": 100,
+                "playerCount": 163
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 12,
+        "faction": "Humans"
+    },
+    {
+        "id": 51758,
+        "planet": {
+            "index": 211,
+            "name": "NIVEL 43",
+            "sector": "Mirin",
+            "biome": {
+                "name": "Deadlands",
+                "description": "The lifeless grey of this planet is interrupted only by the violet flowers that grow from strange, parasitic outcroppings."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 301092871,
+            "position": {
+                "x": 0.4889177,
+                "y": 0.43328553
+            },
+            "waypoints": [
+                75,
+                122
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Terminids",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 13930592,
+                "missionsLost": 1189394,
+                "missionTime": 41445981351,
+                "terminidKills": 5648474492,
+                "automatonKills": 10197,
+                "illuminateKills": 3702,
+                "bulletsFired": 27533090547,
+                "bulletsHit": 31003231490,
+                "timePlayed": 41445981351,
+                "deaths": 97118610,
+                "revives": 0,
+                "friendlies": 14337193,
+                "missionSuccessRate": 92,
+                "accuracy": 100,
+                "playerCount": 477
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 18,
+        "faction": "Humans"
+    },
+    {
+        "id": 51769,
+        "planet": {
+            "index": 124,
+            "name": "BORE ROCK",
+            "sector": "Falstaff",
+            "biome": {
+                "name": "Basic Swamp",
+                "description": "Tall, gnarled trees flourish across the surface of this forested world. Sunlight filters past dangling vines, to the saturated undergrowth below."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 2435651414,
+            "position": {
+                "x": 0.3259798,
+                "y": 0.4174094
+            },
+            "waypoints": [
+                269
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 17291432,
+                "missionsLost": 1832209,
+                "missionTime": 58154098124,
+                "terminidKills": 7670612422,
+                "automatonKills": 27089,
+                "illuminateKills": 6219,
+                "bulletsFired": 36597315613,
+                "bulletsHit": 41718927204,
+                "timePlayed": 58154098124,
+                "deaths": 143333602,
+                "revives": 0,
+                "friendlies": 19835837,
+                "missionSuccessRate": 90,
+                "accuracy": 100,
+                "playerCount": 295
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 22,
+        "faction": "Humans"
+    },
+    {
+        "id": 51778,
+        "planet": {
+            "index": 269,
+            "name": "BRILLIANCE",
+            "sector": "Orion",
+            "biome": {
+                "name": "Deciduous Forest",
+                "description": "Broadleaf woodlands spread across rolling hills, broken by shallow waters that wind through mossy logs, flowers, and stone. (UNOFFICIAL)"
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 224163544,
+            "position": {
+                "x": 0.341,
+                "y": 0.323
+            },
+            "waypoints": [],
+            "maxHealth": 2000000,
+            "health": 2000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 13498388,
+                "missionsLost": 887055,
+                "missionTime": 47437729855,
+                "terminidKills": 6416440669,
+                "automatonKills": 9514,
+                "illuminateKills": 76305,
+                "bulletsFired": 29802705427,
+                "bulletsHit": 35067969096,
+                "timePlayed": 47437729855,
+                "deaths": 92246293,
+                "revives": 0,
+                "friendlies": 14443515,
+                "missionSuccessRate": 93,
+                "accuracy": 100,
+                "playerCount": 2927
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 9,
+        "faction": "Humans"
+    },
+    {
+        "id": 51786,
+        "planet": {
+            "index": 273,
+            "name": "ALDERIDGE COVE",
+            "sector": "Guang",
+            "biome": {
+                "name": "Deadlands",
+                "description": "The lifeless grey of this planet is interrupted only by the violet flowers that grow from strange, parasitic outcroppings."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 1616302990,
+            "position": {
+                "x": -0.328,
+                "y": -0.381
+            },
+            "waypoints": [
+                98,
+                145
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1127468,
+                "missionsLost": 95919,
+                "missionTime": 4217871592,
+                "terminidKills": 10834,
+                "automatonKills": 2006,
+                "illuminateKills": 478615727,
+                "bulletsFired": 3103843568,
+                "bulletsHit": 3463391938,
+                "timePlayed": 4217871592,
+                "deaths": 8203122,
+                "revives": 0,
+                "friendlies": 1301863,
+                "missionSuccessRate": 92,
+                "accuracy": 100,
+                "playerCount": 12
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 4,
+        "faction": "Humans"
+    },
+    {
+        "id": 51791,
+        "planet": {
+            "index": 93,
+            "name": "NEW STOCKHOLM",
+            "sector": "Hanzo",
+            "biome": {
+                "name": "Icy Glaciers",
+                "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+            },
+            "hazards": [
+                {
+                    "name": "Blizzards",
+                    "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 3515684391,
+            "position": {
+                "x": 0.1470731,
+                "y": -0.5095566
+            },
+            "waypoints": [],
+            "maxHealth": 1000000,
+            "health": 774633,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 0.00027777778,
+            "event": null,
+            "statistics": {
+                "missionsWon": 3129237,
+                "missionsLost": 375072,
+                "missionTime": 11095285652,
+                "terminidKills": 52895,
+                "automatonKills": 7033,
+                "illuminateKills": 1687385261,
+                "bulletsFired": 11344934432,
+                "bulletsHit": 10940294134,
+                "timePlayed": 11095285652,
+                "deaths": 24164755,
+                "revives": 0,
+                "friendlies": 3537294,
+                "missionSuccessRate": 89,
+                "accuracy": 96,
+                "playerCount": 34
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 10,
+        "faction": "Humans"
+    },
+    {
+        "id": 51793,
+        "planet": {
+            "index": 138,
+            "name": "ALAIRT III",
+            "sector": "Hanzo",
+            "biome": {
+                "name": "Ionic Jungle",
+                "description": "The strange subversion of photosynthesis that sustains the oddly-hued flora that flourishes on this planet remains an intriguing mystery to Super Earth's greatest exo-biologists."
+            },
+            "hazards": [
+                {
+                    "name": "Ion Storms",
+                    "description": "Ion storms intermittently disable Stratagems."
+                }
+            ],
+            "hash": 1534729714,
+            "position": {
+                "x": 0.11354035,
+                "y": -0.5914251
+            },
+            "waypoints": [
+                93,
+                139,
+                180
+            ],
+            "maxHealth": 2200000,
+            "health": 2200000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4152000,
+                "missionsLost": 535685,
+                "missionTime": 15356707232,
+                "terminidKills": 4105,
+                "automatonKills": 283,
+                "illuminateKills": 2550101063,
+                "bulletsFired": 11397301829,
+                "bulletsHit": 11940381974,
+                "timePlayed": 15356707232,
+                "deaths": 36824000,
+                "revives": 0,
+                "friendlies": 5304166,
+                "missionSuccessRate": 88,
+                "accuracy": 100,
+                "playerCount": 31
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 755864726,
+                    "name": "GREATER STOROUSE",
+                    "description": "null",
+                    "health": 200000,
+                    "maxHealth": 200000,
+                    "size": "Town",
+                    "regenPerSecond": 0.5555556,
+                    "availabilityFactor": 0.4904,
+                    "isAvailable": false,
+                    "players": 0
+                },
+                {
+                    "id": 1,
+                    "hash": 2258293610,
+                    "name": "NEW STOROUSE",
+                    "description": "null",
+                    "health": 200000,
+                    "maxHealth": 200000,
+                    "size": "Town",
+                    "regenPerSecond": 0.5555556,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 3
+                },
+                {
+                    "id": 2,
+                    "hash": 3006088005,
+                    "name": "SHED",
+                    "description": "null",
+                    "health": 200000,
+                    "maxHealth": 200000,
+                    "size": "Town",
+                    "regenPerSecond": 0.5555556,
+                    "availabilityFactor": 0.83666,
+                    "isAvailable": false,
+                    "players": 0
+                },
+                {
+                    "id": 3,
+                    "hash": 476417027,
+                    "name": "FREE TRADE",
+                    "description": "null",
+                    "health": 600000,
+                    "maxHealth": 600000,
+                    "size": "MegaCity",
+                    "regenPerSecond": 1.6666666,
+                    "availabilityFactor": 0.22048,
+                    "isAvailable": true,
+                    "players": 3
+                }
+            ]
+        },
+        "type": 0,
+        "count": 9,
+        "faction": "Humans"
+    },
+    {
+        "id": 51799,
+        "planet": {
+            "index": 89,
+            "name": "MOG",
+            "sector": "Morgon",
+            "biome": {
+                "name": "Icy Glaciers",
+                "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+            },
+            "hazards": [
+                {
+                    "name": "Blizzards",
+                    "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 2695815635,
+            "position": {
+                "x": 0.29074797,
+                "y": -0.35328123
+            },
+            "waypoints": [
+                90
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 6.9444447,
+            "event": null,
+            "statistics": {
+                "missionsWon": 3231043,
+                "missionsLost": 338148,
+                "missionTime": 13160353562,
+                "terminidKills": 42649,
+                "automatonKills": 4382,
+                "illuminateKills": 1884830208,
+                "bulletsFired": 10385280940,
+                "bulletsHit": 10591946766,
+                "timePlayed": 13160353562,
+                "deaths": 28086560,
+                "revives": 0,
+                "friendlies": 4230928,
+                "missionSuccessRate": 90,
+                "accuracy": 100,
+                "playerCount": 100
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 12,
+        "faction": "Humans"
+    },
+    {
+        "id": 51800,
+        "planet": {
+            "index": 94,
+            "name": "OASIS",
+            "sector": "Rictus",
+            "biome": {
+                "name": "Volcanic Jungle",
+                "description": "Abundant with life, this wet planet is covered in deep oceans, thick forests, and tall grasses."
+            },
+            "hazards": [
+                {
+                    "name": "Volcanic Activity",
+                    "description": "Volcanoes throw burning rocks around this planet."
+                }
+            ],
+            "hash": 997855239,
+            "position": {
+                "x": 0.00063157,
+                "y": -0.4440751
+            },
+            "waypoints": [
+                92,
+                139,
+                140
+            ],
+            "maxHealth": 1400000,
+            "health": 1400000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 5.5555553,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1653027,
+                "missionsLost": 283895,
+                "missionTime": 5461527610,
+                "terminidKills": 107847,
+                "automatonKills": 6713,
+                "illuminateKills": 778221669,
+                "bulletsFired": 4075885852,
+                "bulletsHit": 4004667198,
+                "timePlayed": 5461527610,
+                "deaths": 14499530,
+                "revives": 0,
+                "friendlies": 1809329,
+                "missionSuccessRate": 85,
+                "accuracy": 98,
+                "playerCount": 59
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 3263317504,
+                    "name": "RESPITE",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 20
+                }
+            ]
+        },
+        "type": 0,
+        "count": 12,
+        "faction": "Humans"
+    },
+    {
+        "id": 51813,
+        "planet": {
+            "index": 113,
+            "name": "AESIR PASS",
+            "sector": "Hydra",
+            "biome": {
+                "name": "Deadlands",
+                "description": "The lifeless grey of this planet is interrupted only by the violet flowers that grow from strange, parasitic outcroppings."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 3407029244,
+            "position": {
+                "x": -0.34874794,
+                "y": 0.28628126
+            },
+            "waypoints": [],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 5.5555553,
+            "event": null,
+            "statistics": {
+                "missionsWon": 8200030,
+                "missionsLost": 798714,
+                "missionTime": 26722065028,
+                "terminidKills": 2069,
+                "automatonKills": 2020695050,
+                "illuminateKills": 556,
+                "bulletsFired": 10792058410,
+                "bulletsHit": 11426213108,
+                "timePlayed": 26722065028,
+                "deaths": 60052821,
+                "revives": 0,
+                "friendlies": 6637564,
+                "missionSuccessRate": 91,
+                "accuracy": 100,
+                "playerCount": 138
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 13,
+        "faction": "Humans"
+    },
+    {
+        "id": 51818,
+        "planet": {
+            "index": 261,
+            "name": "FURY",
+            "sector": "Xzar",
+            "biome": {
+                "name": "Magma",
+                "description": "Constant eruptions keep this planet covered in lava flows and utterly inhospitable to Democratic life. It also makes it a treasure trove of rare minerals."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 3487417548,
+            "position": {
+                "x": -0.729,
+                "y": 0.172
+            },
+            "waypoints": [
+                154,
+                158,
+                242
+            ],
+            "maxHealth": 2000000,
+            "health": 2000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 5.5555553,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4088582,
+                "missionsLost": 820850,
+                "missionTime": 16392572115,
+                "terminidKills": 31478,
+                "automatonKills": 1242751697,
+                "illuminateKills": 26696,
+                "bulletsFired": 8198620852,
+                "bulletsHit": 8611077138,
+                "timePlayed": 16392572115,
+                "deaths": 40795023,
+                "revives": 0,
+                "friendlies": 3692157,
+                "missionSuccessRate": 83,
+                "accuracy": 100,
+                "playerCount": 70
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 7,
+        "faction": "Humans"
+    },
+    {
+        "id": 51830,
+        "planet": {
+            "index": 173,
+            "name": "GATRIA",
+            "sector": "Jin Xi",
+            "biome": {
+                "name": "Ionic Crimson",
+                "description": "A crimson algae has propagated wildly across this entire planet, coating its rocky hills with a constant red that masks the spilt blood of the heroes who defend it from tyranny."
+            },
+            "hazards": [
+                {
+                    "name": "Ion Storms",
+                    "description": "Ion storms intermittently disable Stratagems."
+                }
+            ],
+            "hash": 1039531899,
+            "position": {
+                "x": 0.8252936,
+                "y": -0.13200772
+            },
+            "waypoints": [
+                217,
+                218,
+                268
+            ],
+            "maxHealth": 1500000,
+            "health": 1498637,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 23064740,
+                "missionsLost": 1569003,
+                "missionTime": 78592180668,
+                "terminidKills": 11235588710,
+                "automatonKills": 37824,
+                "illuminateKills": 11331,
+                "bulletsFired": 47153677745,
+                "bulletsHit": 55493833782,
+                "timePlayed": 78592180668,
+                "deaths": 151158439,
+                "revives": 0,
+                "friendlies": 24338936,
+                "missionSuccessRate": 93,
+                "accuracy": 100,
+                "playerCount": 7630
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 3964263469,
+                    "name": "ALTONBURG",
+                    "description": "null",
+                    "health": 20507,
+                    "maxHealth": 100000,
+                    "size": "Settlement",
+                    "regenPerSecond": 0.2777778,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 1738
+                },
+                {
+                    "id": 1,
+                    "hash": 3067104866,
+                    "name": "ERSATZ",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.80954,
+                    "isAvailable": true,
+                    "players": 494
+                }
+            ]
+        },
+        "type": 0,
+        "count": 20,
+        "faction": "Humans"
+    },
+    {
+        "id": 51833,
+        "planet": {
+            "index": 266,
+            "name": "MOX",
+            "sector": "Trigon",
+            "biome": {
+                "name": "Magma",
+                "description": "Constant eruptions keep this planet covered in lava flows and utterly inhospitable to Democratic life. It also makes it a treasure trove of rare minerals."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 1316898847,
+            "position": {
+                "x": -0.766,
+                "y": 0.41
+            },
+            "waypoints": [
+                244,
+                246
+            ],
+            "maxHealth": 2000000,
+            "health": 1477314,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": -2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4313726,
+                "missionsLost": 734467,
+                "missionTime": 17423800292,
+                "terminidKills": 77496,
+                "automatonKills": 1497959553,
+                "illuminateKills": 9813,
+                "bulletsFired": 9803199966,
+                "bulletsHit": 10234769904,
+                "timePlayed": 17423800292,
+                "deaths": 42415468,
+                "revives": 0,
+                "friendlies": 4690206,
+                "missionSuccessRate": 85,
+                "accuracy": 100,
+                "playerCount": 73
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 7,
+        "faction": "Humans"
+    },
+    {
+        "id": 51836,
+        "planet": {
+            "index": 72,
+            "name": "JULHEIM",
+            "sector": "Nanos",
+            "biome": {
+                "name": "Icy Glaciers",
+                "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+            },
+            "hazards": [
+                {
+                    "name": "Blizzards",
+                    "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 922433838,
+            "position": {
+                "x": -0.52319145,
+                "y": 0.14335436
+            },
+            "waypoints": [
+                109,
+                111
+            ],
+            "maxHealth": 1600000,
+            "health": 633379,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": -2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4908026,
+                "missionsLost": 361237,
+                "missionTime": 17798035487,
+                "terminidKills": 4925,
+                "automatonKills": 11157008479,
+                "illuminateKills": 277320405,
+                "bulletsFired": 20454577710,
+                "bulletsHit": 8504126694,
+                "timePlayed": 17798035487,
+                "deaths": 37799772,
+                "revives": 0,
+                "friendlies": 4160947,
+                "missionSuccessRate": 93,
+                "accuracy": 41,
+                "playerCount": 589
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 3034375188,
+                    "name": "FROSTOWN",
+                    "description": "null",
+                    "health": 600000,
+                    "maxHealth": 600000,
+                    "size": "MegaCity",
+                    "regenPerSecond": 1.6666666,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 129
+                }
+            ]
+        },
+        "type": 0,
+        "count": 13,
+        "faction": "Humans"
+    },
+    {
+        "id": 51839,
+        "planet": {
+            "index": 218,
+            "name": "PHERKAD SECUNDUS",
+            "sector": "Farsight",
+            "biome": {
+                "name": "Basic Swamp",
+                "description": "Tall, gnarled trees flourish across the surface of this forested world. Sunlight filters past dangling vines, to the saturated undergrowth below."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 1272337220,
+            "position": {
+                "x": 0.8658252,
+                "y": -0.30003393
+            },
+            "waypoints": [
+                219
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 3527783,
+                "missionsLost": 364870,
+                "missionTime": 13078955945,
+                "terminidKills": 1729796802,
+                "automatonKills": 3062,
+                "illuminateKills": 1751,
+                "bulletsFired": 8853619444,
+                "bulletsHit": 9628389516,
+                "timePlayed": 13078955945,
+                "deaths": 28165791,
+                "revives": 0,
+                "friendlies": 4122528,
+                "missionSuccessRate": 90,
+                "accuracy": 100,
+                "playerCount": 340
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 6,
+        "faction": "Humans"
+    },
+    {
+        "id": 51843,
+        "planet": {
+            "index": 215,
+            "name": "PARTION",
+            "sector": "Sten",
+            "biome": {
+                "name": "Scorched Moor",
+                "description": "Scorching temperatures, high winds, and low precipitation cause a near-constant cycle of fires to sweep this planet, punctuated by short bursts of lush rebirth between infernos."
+            },
+            "hazards": [
+                {
+                    "name": "Fire Tornadoes",
+                    "description": "Planet is ravaged by deadly fire tornadoes."
+                }
+            ],
+            "hash": 2633633039,
+            "position": {
+                "x": 0.8417918,
+                "y": 0.10094728
+            },
+            "waypoints": [
+                171,
+                213,
+                217
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Terminids",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4656832,
+                "missionsLost": 364636,
+                "missionTime": 14784457357,
+                "terminidKills": 1726448647,
+                "automatonKills": 1771,
+                "illuminateKills": 706,
+                "bulletsFired": 7386516478,
+                "bulletsHit": 8436040182,
+                "timePlayed": 14784457357,
+                "deaths": 29332343,
+                "revives": 0,
+                "friendlies": 4674609,
+                "missionSuccessRate": 92,
+                "accuracy": 100,
+                "playerCount": 875
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 7,
+        "faction": "Humans"
+    },
+    {
+        "id": 51844,
+        "planet": {
+            "index": 79,
+            "name": "HEETH",
+            "sector": "Orion",
+            "biome": {
+                "name": "Icy Glaciers",
+                "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+            },
+            "hazards": [
+                {
+                    "name": "Blizzards",
+                    "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 1391690878,
+            "position": {
+                "x": 0.39437926,
+                "y": 0.27310377
+            },
+            "waypoints": [
+                77,
+                125,
+                168,
+                269
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Terminids",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 5.5555553,
+            "event": null,
+            "statistics": {
+                "missionsWon": 14809520,
+                "missionsLost": 1026931,
+                "missionTime": 47711884697,
+                "terminidKills": 6726239131,
+                "automatonKills": 15612,
+                "illuminateKills": 11907,
+                "bulletsFired": 32514317345,
+                "bulletsHit": 36716684178,
+                "timePlayed": 47711884697,
+                "deaths": 96522177,
+                "revives": 2,
+                "friendlies": 16911337,
+                "missionSuccessRate": 93,
+                "accuracy": 100,
+                "playerCount": 2710
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 19,
+        "faction": "Humans"
+    },
+    {
+        "id": 51845,
+        "planet": {
+            "index": 157,
+            "name": "CHARON PRIME",
+            "sector": "Andromeda",
+            "biome": {
+                "name": "Ionic Crimson",
+                "description": "A crimson algae has propagated wildly across this entire planet, coating its rocky hills with a constant red that masks the spilt blood of the heroes who defend it from tyranny."
+            },
+            "hazards": [
+                {
+                    "name": "Ion Storms",
+                    "description": "Ion storms intermittently disable Stratagems."
+                }
+            ],
+            "hash": 2007360508,
+            "position": {
+                "x": -0.575186,
+                "y": 0.26594892
+            },
+            "waypoints": [
+                110,
+                156,
+                158,
+                199
+            ],
+            "maxHealth": 2000000,
+            "health": 1363775,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 5.5555553,
+            "event": null,
+            "statistics": {
+                "missionsWon": 9929865,
+                "missionsLost": 936820,
+                "missionTime": 32718509952,
+                "terminidKills": 916,
+                "automatonKills": 2746337512,
+                "illuminateKills": 3933,
+                "bulletsFired": 13691552482,
+                "bulletsHit": 14914745928,
+                "timePlayed": 32718509952,
+                "deaths": 65099494,
+                "revives": 0,
+                "friendlies": 6804114,
+                "missionSuccessRate": 91,
+                "accuracy": 100,
+                "playerCount": 2395
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 3216000044,
+                    "name": "MASKIN",
+                    "description": "null",
+                    "health": 1000000,
+                    "maxHealth": 1000000,
+                    "size": "Settlement",
+                    "regenPerSecond": 0,
+                    "availabilityFactor": 1,
+                    "isAvailable": false,
+                    "players": 23
+                }
+            ]
+        },
+        "type": 0,
+        "count": 16,
+        "faction": "Humans"
+    },
+    {
+        "id": 51846,
+        "planet": {
+            "index": 198,
+            "name": "MARFARK",
+            "sector": "Andromeda",
+            "biome": {
+                "name": "Icy Glaciers",
+                "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+            },
+            "hazards": [
+                {
+                    "name": "Blizzards",
+                    "description": "Intense blizzard reduce mobility and moderately reduce visibility for both enemy and friendly units."
+                }
+            ],
+            "hash": 2831860380,
+            "position": {
+                "x": -0.43697178,
+                "y": 0.3259796
+            },
+            "waypoints": [
+                110,
+                113,
+                199,
+                200
+            ],
+            "maxHealth": 2600000,
+            "health": 2600000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 19682143,
+                "missionsLost": 2237835,
+                "missionTime": 72895005446,
+                "terminidKills": 20795,
+                "automatonKills": 5700664275,
+                "illuminateKills": 4535,
+                "bulletsFired": 32908564723,
+                "bulletsHit": 35390399954,
+                "timePlayed": 72895005446,
+                "deaths": 171538321,
+                "revives": 0,
+                "friendlies": 16937864,
+                "missionSuccessRate": 89,
+                "accuracy": 100,
+                "playerCount": 773
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 1878476075,
+                    "name": "TECHNOLOCKIA ALLATEED",
+                    "description": "null",
+                    "health": 1000000,
+                    "maxHealth": 1000000,
+                    "size": "Settlement",
+                    "regenPerSecond": 2.7777777,
+                    "availabilityFactor": 0.50434,
+                    "isAvailable": false,
+                    "players": 2
+                },
+                {
+                    "id": 1,
+                    "hash": 3644870667,
+                    "name": "DOGTOWN",
+                    "description": "null",
+                    "health": 600000,
+                    "maxHealth": 600000,
+                    "size": "MegaCity",
+                    "regenPerSecond": 1.6666666,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 254
+                }
+            ]
+        },
+        "type": 0,
+        "count": 24,
+        "faction": "Humans"
+    },
+    {
+        "id": 51856,
+        "planet": {
+            "index": 219,
+            "name": "POLARIS PRIME",
+            "sector": "Farsight",
+            "biome": {
+                "name": "Desert Cliffs",
+                "description": "A desert planet prone to unpredictable and dangerous sand twisters."
+            },
+            "hazards": [
+                {
+                    "name": "Tremors",
+                    "description": "Frequent earthquakes stun players and enemies alike."
+                }
+            ],
+            "hash": 1029706994,
+            "position": {
+                "x": 0.7575288,
+                "y": -0.351093
+            },
+            "waypoints": [
+                220
+            ],
+            "maxHealth": 2000000,
+            "health": 2000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Terminids",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1579930,
+                "missionsLost": 132740,
+                "missionTime": 5675258859,
+                "terminidKills": 760439426,
+                "automatonKills": 8251,
+                "illuminateKills": 59966622,
+                "bulletsFired": 3547423984,
+                "bulletsHit": 4089750380,
+                "timePlayed": 5675258859,
+                "deaths": 12448522,
+                "revives": 0,
+                "friendlies": 1866621,
+                "missionSuccessRate": 92,
+                "accuracy": 100,
+                "playerCount": 1409
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 3550784979,
+                    "name": "VILHELMINA DOROTHEA FREDRIKA",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.62386,
+                    "isAvailable": false,
+                    "players": 1
+                },
+                {
+                    "id": 1,
+                    "hash": 974467043,
+                    "name": "MOGO PLAINS",
+                    "description": "null",
+                    "health": 200000,
+                    "maxHealth": 200000,
+                    "size": "Town",
+                    "regenPerSecond": 0.5555556,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 166
+                },
+                {
+                    "id": 2,
+                    "hash": 1599927394,
+                    "name": "KALASATAMA PORT",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.32137,
+                    "isAvailable": false,
+                    "players": 0
+                }
+            ]
+        },
+        "type": 0,
+        "count": 8,
+        "faction": "Humans"
+    },
+    {
+        "id": 51858,
+        "planet": {
+            "index": 184,
+            "name": "HYDROBIUS",
+            "sector": "Omega",
+            "biome": {
+                "name": "Desert Cliffs",
+                "description": "A desert planet prone to unpredictable and dangerous sand twisters."
+            },
+            "hazards": [
+                {
+                    "name": "Tremors",
+                    "description": "Frequent earthquakes stun players and enemies alike."
+                }
+            ],
+            "hash": 1722929190,
+            "position": {
+                "x": -0.04842106,
+                "y": -0.70721954
+            },
+            "waypoints": [
+                140,
+                182,
+                185
+            ],
+            "maxHealth": 1400000,
+            "health": 1400000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Illuminate",
+            "regenPerSecond": 2.7777777,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4789526,
+                "missionsLost": 545723,
+                "missionTime": 18056994951,
+                "terminidKills": 76373,
+                "automatonKills": 15750,
+                "illuminateKills": 2532849573,
+                "bulletsFired": 13974965055,
+                "bulletsHit": 14410340692,
+                "timePlayed": 18056994951,
+                "deaths": 39391895,
+                "revives": 0,
+                "friendlies": 5581003,
+                "missionSuccessRate": 89,
+                "accuracy": 100,
+                "playerCount": 67
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 3184875338,
+                    "name": "GENERATORSVILLE",
+                    "description": "null",
+                    "health": 400000,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 1,
+                    "isAvailable": true,
+                    "players": 22
+                }
+            ]
+        },
+        "type": 0,
+        "count": 12,
+        "faction": "Humans"
+    },
+    {
+        "id": 51859,
+        "planet": {
+            "index": 245,
+            "name": "WASAT",
+            "sector": "Ymir",
+            "biome": {
+                "name": "Acidic Badlands",
+                "description": "Dense, toxic fumes from deep within the planet's crust seep out of cracks in the earth and coat the ground in a sickly haze."
+            },
+            "hazards": [
+                {
+                    "name": "Acid Storms",
+                    "description": "Corrosive acid storms temporarily reduce armor effectiveness for both enemy and friendly units."
+                }
+            ],
+            "hash": 3825459240,
+            "position": {
+                "x": -0.6519177,
+                "y": 0.45428553
+            },
+            "waypoints": [],
+            "maxHealth": 2000000,
+            "health": 895425,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 6.9444447,
+            "event": null,
+            "statistics": {
+                "missionsWon": 2972603,
+                "missionsLost": 316619,
+                "missionTime": 11033495550,
+                "terminidKills": 1254,
+                "automatonKills": 981703362,
+                "illuminateKills": 17700,
+                "bulletsFired": 5439263481,
+                "bulletsHit": 5660617806,
+                "timePlayed": 11033495550,
+                "deaths": 27687689,
+                "revives": 0,
+                "friendlies": 2865005,
+                "missionSuccessRate": 90,
+                "accuracy": 100,
+                "playerCount": 27305
+            },
+            "attacking": [],
+            "regions": [
+                {
+                    "id": 0,
+                    "hash": 4264188855,
+                    "name": "MIRAGE",
+                    "description": "null",
+                    "health": 50327,
+                    "maxHealth": 400000,
+                    "size": "City",
+                    "regenPerSecond": 1.1111112,
+                    "availabilityFactor": 0.42433852,
+                    "isAvailable": true,
+                    "players": 12347
+                },
+                {
+                    "id": 1,
+                    "hash": 2563609963,
+                    "name": "DRYWELL",
+                    "description": "null",
+                    "health": 600000,
+                    "maxHealth": 600000,
+                    "size": "MegaCity",
+                    "regenPerSecond": 1.6666666,
+                    "availabilityFactor": 1,
+                    "isAvailable": false,
+                    "players": 108
+                }
+            ]
+        },
+        "type": 0,
+        "count": 15,
+        "faction": "Humans"
+    },
+    {
+        "id": 51860,
+        "planet": {
+            "index": 249,
+            "name": "X-45",
+            "sector": "Ymir",
+            "biome": {
+                "name": "Basic Swamp",
+                "description": "Tall, gnarled trees flourish across the surface of this forested world. Sunlight filters past dangling vines, to the saturated undergrowth below."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 2165203458,
+            "position": {
+                "x": -0.6895062,
+                "y": 0.5908651
+            },
+            "waypoints": [
+                245
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 4.1666665,
+            "event": null,
+            "statistics": {
+                "missionsWon": 1957927,
+                "missionsLost": 205459,
+                "missionTime": 7778900478,
+                "terminidKills": 4707,
+                "automatonKills": 637121772,
+                "illuminateKills": 31227,
+                "bulletsFired": 3137858937,
+                "bulletsHit": 3457352162,
+                "timePlayed": 7778900478,
+                "deaths": 15767459,
+                "revives": 0,
+                "friendlies": 1963092,
+                "missionSuccessRate": 90,
+                "accuracy": 100,
+                "playerCount": 252
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 13,
+        "faction": "Humans"
+    },
+    {
+        "id": 51863,
+        "planet": {
+            "index": 251,
+            "name": "ZEFIA",
+            "sector": "Tanis",
+            "biome": {
+                "name": "Ethereal Jungle",
+                "description": "This world teems with ethereal, boundless, and peculiar plant life that spreads silent and uninterrupted across its entire surface."
+            },
+            "hazards": [
+                {
+                    "name": "None",
+                    "description": "This planet's environment is not yet known, or has no environmental modifiers."
+                }
+            ],
+            "hash": 252504470,
+            "position": {
+                "x": -0.048947096,
+                "y": 0.72179186
+            },
+            "waypoints": [
+                162
+            ],
+            "maxHealth": 1000000,
+            "health": 1000000,
+            "disabled": false,
+            "initialOwner": "Humans",
+            "currentOwner": "Automaton",
+            "regenPerSecond": 6.9444447,
+            "event": null,
+            "statistics": {
+                "missionsWon": 4006217,
+                "missionsLost": 436401,
+                "missionTime": 15139974848,
+                "terminidKills": 4094,
+                "automatonKills": 1187309399,
+                "illuminateKills": 24851,
+                "bulletsFired": 6598899049,
+                "bulletsHit": 7182427082,
+                "timePlayed": 15139974848,
+                "deaths": 35397093,
+                "revives": 0,
+                "friendlies": 3598907,
+                "missionSuccessRate": 90,
+                "accuracy": 100,
+                "playerCount": 28
+            },
+            "attacking": [],
+            "regions": []
+        },
+        "type": 0,
+        "count": 13,
+        "faction": "Humans"
+    }
+]
